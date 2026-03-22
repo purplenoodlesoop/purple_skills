@@ -4,8 +4,8 @@ Use <https://github.com/purplenoodlesoop/ai_dart_linter/blob/master/SKILL.md>
 
 ## Packages
 
-- `pure`
-- `fn`
+- `pure` with <https://github.com/purplenoodlesoop/pure/blob/master/SKILL.md>
+- `fn` with <https://github.com/purplenoodlesoop/fn/blob/master/SKILL.md>
 - `freezed`
 - `json_serizalizable`
 - `stream_transform`
@@ -17,16 +17,6 @@ Use <https://github.com/purplenoodlesoop/ai_dart_linter/blob/master/SKILL.md>
 - ALL models of product types (Only with single constructor) using freezed
 - ALL Json Serialization using json_serializable
 - ALL Unions (sum types) using pure with:
-
-```dart
-mixin _$ {}
-
-sealed class Shape<T> = TaggedUnion<T> with _$;
-
-class Circle = Shape<({radius: double})> wihth _$;
-
-class Rectangle = Shape<({width: double, height: double})> with _$;
-```
 
 - ALL side effects are wrapped in fn, either Fx or StreamFx
 - Style should be functional, with no mutable state, and no side effects outside of fn. This means that all functions should be pure, and any side effects should be wrapped in fn.
